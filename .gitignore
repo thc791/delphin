@@ -1,0 +1,16 @@
+# Ambiente virtuale Python
+/venv
+
+# Cartella per i modelli di IA scaricati
+/models/
+
+# Cartella per il database vettoriale locale (es. ChromaDB)
+/db/
+/vector_stores/
+
+# File di configurazione con segreti
+.env
+
+# File di cache di Python
+__pycache__/
+*.pyc

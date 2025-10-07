@@ -1,0 +1,8 @@
+# Dipendenze Python del progetto
+flask
+langchain
+langchain_community
+sentence-transformers
+chromadb
+pypdf
+python-dotenv
